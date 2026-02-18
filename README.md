@@ -27,20 +27,3 @@ The dataset includes the following columns:
 | **Industry** | Industry sector of the organization | String |
 | **Number of employees** | Total count of employees | Integer |
 
-## Usage
-
-You can load this dataset using Python and pandas:
-
-```python
-import pandas as pd
-
-# Load the raw data sheet
-df = pd.read_excel('organizations-100000.xlsx', sheet_name='organizations-100000')
-
-# Display the first few rows
-print(df.head())
-
-# Load the summary sheet
-summary_df = pd.read_excel('organizations-100000.xlsx', sheet_name='Sheet1')
-print(summary_df.head())
-```
